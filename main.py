@@ -20,6 +20,9 @@ def setup_logging() -> None:
 def main(arguments: list[str] | None = None) -> int:
     """Start the GUI or the shared restricted recording runner."""
     arguments = list(sys.argv[1:] if arguments is None else arguments)
+    if len(arguments) == 2 and arguments[0] == "--packaging-check":
+        from core.packaging_checks import main as packaging_main
+        return packaging_main(arguments[1])
     if arguments and arguments[0] in {"--run-script", "--script-worker"}:
         from core.script_cli import main as script_main, worker_main
         return (worker_main if arguments[0] == "--script-worker" else script_main)(arguments[1:])

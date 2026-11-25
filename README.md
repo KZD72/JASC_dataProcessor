@@ -179,6 +179,15 @@ For a Windows distribution, install `requirements-build.txt` in the build
 environment and run `python build_windows.py`. An optional `--tools` folder can
 supply a local PyInstaller installation. The build produces
 `artifacts/standalone/JASC/JASC.exe` and the console entry point `JASC-cli.exe`.
+For a per-user offline Windows installer, use `build_windows_installer.ps1` with
+the working x64 Python interpreter. It builds the PyInstaller folder and packages
+it with NSIS into `output/installers/Setup.exe`, including Python/runtime libraries,
+the manual, curated examples, dependency notices and a matching source snapshot.
+It creates current-user Start menu shortcuts and an uninstaller in Windows
+Installed apps. See [WINDOWS_INSTALL.txt](WINDOWS_INSTALL.txt) for the build command,
+installation/uninstallation instructions and the optional real installation test;
+the NSIS source is [installer/JASC.nsi](installer/JASC.nsi).
+
 Copy the **whole JASC folder**, including `_internal`; recipients do not need a
 separate Python installation. Both support `--run-script` with the same arguments.
 Run the opt-in bundle tests with `JASC_TEST_BUNDLE` set to that folder. A fresh

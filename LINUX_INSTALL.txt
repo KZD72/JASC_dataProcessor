@@ -42,6 +42,39 @@ https://doc.qt.io/qt-6/linux-requirements.html
 For X11, common missing components include libxcb-cursor, libxkbcommon-x11,
 libGL/OpenGL and Fontconfig; install the equivalents for your distribution.
 
+TROUBLESHOOT QT STARTUP: WAYLAND / XCB
+------------------------------------
+An error saying a platform plugin was found but could not be loaded can mean
+that one of its native shared-library dependencies is missing. The message
+about xcb-cursor0/libxcb-cursor0 refers to an OS package, not a pip package.
+
+For Ubuntu/Debian (and derivatives using these package names):
+sudo apt update
+sudo apt install libxcb-cursor0
+
+For Fedora:
+sudo dnf install xcb-util-cursor
+
+Retry the normal launcher after installing the missing library. If the Wayland
+plugin still fails, try Qt's X11 backend for this launch only:
+QT_QPA_PLATFORM=xcb ~/.local/opt/JASC-0.1.0/JASC
+
+The xcb backend needs an accessible X11 display (normally XWayland in a Wayland
+desktop session). Use your custom installation path if applicable. Do not run
+JASC itself with sudo or permanently change Qt's global plugin paths.
+
+For details about the exact failed library/plugin, run:
+QT_DEBUG_PLUGINS=1 QT_QPA_PLATFORM=xcb ~/.local/opt/JASC-0.1.0/JASC
+
+Record the missing-library lines and your distribution/version (cat /etc/os-release).
+The xcb-cursor warning alone does not exclude another missing dependency or a
+plugin-version mismatch. Qt documents plugin diagnostics at:
+https://doc.qt.io/qt-6/deployment-plugins.html
+
+The installer's offscreen startup check does not exercise the actual Wayland/X11
+desktop plugins. If installation succeeded, a desktop plugin failure normally
+does not require reinstalling the application after its OS dependencies are fixed.
+
 WHAT INSTALLATION DOES
 -----------------------
 1. Check the embedded archive SHA-256 and its member manifest before extraction.

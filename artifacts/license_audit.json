@@ -1,0 +1,896 @@
+{
+  "installed_distributions": [
+    {
+      "name": "PySide6",
+      "version": "6.11.0",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "classifiers": [],
+      "files": [
+        "pyside6-6.11.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ]
+    },
+    {
+      "name": "PySide6_Essentials",
+      "version": "6.11.0",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "classifiers": [],
+      "files": [
+        "pyside6_essentials-6.11.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ]
+    },
+    {
+      "name": "PySide6_Addons",
+      "version": "6.11.0",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "classifiers": [],
+      "files": [
+        "pyside6_addons-6.11.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ]
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.11.0",
+      "license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "classifiers": [],
+      "files": [
+        "shiboken6-6.11.0.dist-info/licenses/LicenseRef-Qt-Commercial.txt"
+      ]
+    },
+    {
+      "name": "pandas",
+      "version": "3.0.3",
+      "license": "BSD 3-Clause License",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "files": [
+        "pandas-3.0.3.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "polars",
+      "version": "1.44.2",
+      "license": "Copyright (c) 2025 Ritchie Vink",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "files": [
+        "polars-1.44.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "polars-runtime-32",
+      "version": "1.44.2",
+      "license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "files": [
+        "polars_runtime_32-1.44.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "openpyxl",
+      "version": "3.1.5",
+      "license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "files": [
+        "openpyxl-3.1.5.dist-info/LICENCE.rst"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.4",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "classifiers": [],
+      "files": [
+        "numpy-2.4.4.dist-info/licenses/LICENSE.txt",
+        "numpy-2.4.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+        "numpy-2.4.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "numpy-2.4.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+        "numpy-2.4.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "numpy-2.4.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "numpy-2.4.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "numpy-2.4.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "numpy-2.4.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "numpy-2.4.4.dist-info/licenses/numpy/ma/LICENSE",
+        "numpy-2.4.4.dist-info/licenses/numpy/random/LICENSE.md",
+        "numpy-2.4.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md"
+      ]
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.10.9",
+      "license": "License agreement for matplotlib versions 1.3.0 and later",
+      "classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "files": [
+        "matplotlib-3.10.9.dist-info/LICENSE",
+        "matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+        "matplotlib/mpl-data/fonts/ttf/LICENSE_STIX"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1",
+      "license": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "files": [
+        "scipy-1.17.1.dist-info/LICENSE.txt",
+        "scipy/_lib/_uarray/LICENSE",
+        "scipy/fft/_pocketfft/LICENSE.md",
+        "scipy/integrate/LICENSE_DOP",
+        "scipy/spatial/qhull_src/COPYING_QHULL.txt"
+      ]
+    },
+    {
+      "name": "pybaselines",
+      "installed": false
+    },
+    {
+      "name": "odrpack",
+      "version": "0.5.0",
+      "license": "MIT License",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "files": [
+        "odrpack-0.5.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "SciencePlots",
+      "version": "2.2.1",
+      "license": "MIT",
+      "classifiers": [],
+      "files": [
+        "scienceplots-2.2.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "statsmodels",
+      "version": "0.14.6",
+      "license": "BSD License",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "files": [
+        "statsmodels-0.14.6.dist-info/licenses/LICENSE.txt",
+        "statsmodels/LICENSE.txt",
+        "statsmodels/stats/libqsturng/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "cryptography",
+      "version": "46.0.7",
+      "license": "Apache-2.0 OR BSD-3-Clause",
+      "classifiers": [],
+      "files": [
+        "cryptography-46.0.7.dist-info/licenses/LICENSE",
+        "cryptography-46.0.7.dist-info/licenses/LICENSE.APACHE",
+        "cryptography-46.0.7.dist-info/licenses/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "12.2.0",
+      "license": "MIT-CMU",
+      "classifiers": [],
+      "files": [
+        "pillow-12.2.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.3",
+      "license": "BSD 3-Clause License",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "files": [
+        "contourpy-1.3.3.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.0",
+      "license": "=========================",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "files": [
+        "kiwisolver-1.5.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "fonttools",
+      "version": "4.62.1",
+      "license": "MIT",
+      "classifiers": [],
+      "files": [
+        "fonttools-4.62.1.dist-info/licenses/LICENSE",
+        "fonttools-4.62.1.dist-info/licenses/LICENSE.external"
+      ]
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "license": "Copyright (c) 2015, matplotlib project",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "files": [
+        "cycler-0.12.1.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.0",
+      "license": "Apache-2.0 OR BSD-2-Clause",
+      "classifiers": [],
+      "files": [
+        "packaging/licenses/__init__.py",
+        "packaging/licenses/_spdx.py",
+        "packaging-26.0.dist-info/licenses/LICENSE",
+        "packaging-26.0.dist-info/licenses/LICENSE.APACHE",
+        "packaging-26.0.dist-info/licenses/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.2",
+      "license": "MIT",
+      "classifiers": [],
+      "files": [
+        "pyparsing-3.3.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0",
+      "license": "Dual License",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "files": [
+        "python_dateutil-2.9.0.post0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "pytz",
+      "installed": false
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.2",
+      "license": "Apache-2.0",
+      "classifiers": [],
+      "files": [
+        "tzdata-2026.2.dist-info/licenses/LICENSE",
+        "tzdata-2026.2.dist-info/licenses/licenses/LICENSE_APACHE"
+      ]
+    },
+    {
+      "name": "patsy",
+      "version": "1.0.2",
+      "license": "2-clause BSD",
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "files": [
+        "patsy-1.0.2.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "license": "MIT-0",
+      "classifiers": [],
+      "files": [
+        "cffi-2.1.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0",
+      "license": "BSD-3-Clause",
+      "classifiers": [],
+      "files": [
+        "pycparser-3.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "et_xmlfile",
+      "version": "2.0.0",
+      "license": "MIT",
+      "classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "files": [
+        "et_xmlfile-2.0.0.dist-info/AUTHORS.txt",
+        "et_xmlfile-2.0.0.dist-info/LICENCE.python",
+        "et_xmlfile-2.0.0.dist-info/LICENCE.rst"
+      ]
+    },
+    {
+      "name": "reportlab",
+      "installed": false
+    },
+    {
+      "name": "PyInstaller",
+      "installed": false
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "installed": false
+    },
+    {
+      "name": "setuptools",
+      "version": "82.0.1",
+      "license": "MIT",
+      "classifiers": [],
+      "files": [
+        "setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+        "setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+        "setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+        "setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE",
+        "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.APACHE",
+        "setuptools/_vendor/packaging-26.0.dist-info/licenses/LICENSE.BSD",
+        "setuptools/_vendor/packaging/licenses/__init__.py",
+        "setuptools/_vendor/packaging/licenses/_spdx.py"
+      ]
+    },
+    {
+      "name": "pip",
+      "version": "26.0.1",
+      "license": "MIT",
+      "classifiers": [],
+      "files": [
+        "pip-26.0.1.dist-info/licenses/AUTHORS.txt",
+        "pip-26.0.1.dist-info/licenses/LICENSE.txt",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/dependency_groups/LICENSE.txt",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+        "pip-26.0.1.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "fpdf2",
+      "version": "2.8.7",
+      "license": "LGPL-3.0-only",
+      "scope": "PDF-generation tool; not a bundled runtime dependency"
+    }
+  ],
+  "bundled_license_files": [
+    "artifacts/standalone/JASC/_internal/scipy-1.17.1.dist-info/LICENSE.txt",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/LICENSE.txt",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/ma/LICENSE",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+    "artifacts/standalone/JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+    "artifacts/standalone/JASC/_internal/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+    "artifacts/standalone/JASC/_internal/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX",
+    "artifacts/standalone/JASC/_internal/cryptography-46.0.7.dist-info/licenses/LICENSE",
+    "artifacts/standalone/JASC/_internal/cryptography-46.0.7.dist-info/licenses/LICENSE.APACHE",
+    "artifacts/standalone/JASC/_internal/cryptography-46.0.7.dist-info/licenses/LICENSE.BSD"
+  ],
+  "bundled_binary_files": [
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-console-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-datetime-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-debug-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-errorhandling-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-fibers-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-file-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-file-l1-2-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-file-l2-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-handle-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-heap-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-interlocked-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-libraryloader-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-localization-l1-2-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-memory-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-namedpipe-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-processenvironment-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-processthreads-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-processthreads-l1-1-1.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-profile-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-string-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-synch-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-synch-l1-2-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-sysinfo-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-timezone-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-core-util-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-conio-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-convert-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-environment-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-filesystem-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-heap-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-locale-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-math-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-private-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-process-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-runtime-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-stdio-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-string-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-time-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/api-ms-win-crt-utility-l1-1-0.dll",
+    "artifacts/standalone/JASC/_internal/ffi.dll",
+    "artifacts/standalone/JASC/_internal/LIBBZ2.dll",
+    "artifacts/standalone/JASC/_internal/libcrypto-3-x64.dll",
+    "artifacts/standalone/JASC/_internal/libexpat.dll",
+    "artifacts/standalone/JASC/_internal/liblzma.dll",
+    "artifacts/standalone/JASC/_internal/libmpdec-4.dll",
+    "artifacts/standalone/JASC/_internal/libssl-3-x64.dll",
+    "artifacts/standalone/JASC/_internal/MSVCP140.dll",
+    "artifacts/standalone/JASC/_internal/pyexpat.pyd",
+    "artifacts/standalone/JASC/_internal/python3.dll",
+    "artifacts/standalone/JASC/_internal/python313.dll",
+    "artifacts/standalone/JASC/_internal/select.pyd",
+    "artifacts/standalone/JASC/_internal/sqlite3.dll",
+    "artifacts/standalone/JASC/_internal/ucrtbase.dll",
+    "artifacts/standalone/JASC/_internal/unicodedata.pyd",
+    "artifacts/standalone/JASC/_internal/VCRUNTIME140.dll",
+    "artifacts/standalone/JASC/_internal/VCRUNTIME140_1.dll",
+    "artifacts/standalone/JASC/_internal/zlib.dll",
+    "artifacts/standalone/JASC/_internal/_asyncio.pyd",
+    "artifacts/standalone/JASC/_internal/_bz2.pyd",
+    "artifacts/standalone/JASC/_internal/_cffi_backend.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/_ctypes.pyd",
+    "artifacts/standalone/JASC/_internal/_decimal.pyd",
+    "artifacts/standalone/JASC/_internal/_elementtree.pyd",
+    "artifacts/standalone/JASC/_internal/_hashlib.pyd",
+    "artifacts/standalone/JASC/_internal/_lzma.pyd",
+    "artifacts/standalone/JASC/_internal/_multiprocessing.pyd",
+    "artifacts/standalone/JASC/_internal/_overlapped.pyd",
+    "artifacts/standalone/JASC/_internal/_queue.pyd",
+    "artifacts/standalone/JASC/_internal/_socket.pyd",
+    "artifacts/standalone/JASC/_internal/_sqlite3.pyd",
+    "artifacts/standalone/JASC/_internal/_ssl.pyd",
+    "artifacts/standalone/JASC/_internal/_uuid.pyd",
+    "artifacts/standalone/JASC/_internal/_wmi.pyd",
+    "artifacts/standalone/JASC/_internal/_zoneinfo.pyd",
+    "artifacts/standalone/JASC/_internal/contourpy/_contourpy.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/kiwisolver/_cext.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/matplotlib/ft2font.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/matplotlib/_c_internal_utils.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/matplotlib/_image.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/matplotlib/_path.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/matplotlib/_qhull.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/matplotlib/_tri.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy.libs/libscipy_openblas64_-63c857e738469261263c764a36be9436.dll",
+    "artifacts/standalone/JASC/_internal/numpy.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+    "artifacts/standalone/JASC/_internal/odrpack/__odrpack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/odrpack.libs/libgcc_s_seh-1-8fb4e24e46a9b7602b6f6bcd2cf5c1fe.dll",
+    "artifacts/standalone/JASC/_internal/odrpack.libs/libgfortran-5-79ccec1033e2afddf2ab67997a05df2e.dll",
+    "artifacts/standalone/JASC/_internal/odrpack.libs/libgomp-1-1ac7caabb38d86ba96efd1a88231bcfa.dll",
+    "artifacts/standalone/JASC/_internal/odrpack.libs/libopenblas-fe076b06264ab0a5275a19167d63d2de.dll",
+    "artifacts/standalone/JASC/_internal/odrpack.libs/libquadmath-0-2a4984a5e4590fcfe5d3aec56cfa8952.dll",
+    "artifacts/standalone/JASC/_internal/odrpack.libs/libstdc++-6-66b05648c1bba16c38d7b6952d4debf1.dll",
+    "artifacts/standalone/JASC/_internal/odrpack.libs/libwinpthread-1-d66b00e4a4385344bf2be54b03446ea1.dll",
+    "artifacts/standalone/JASC/_internal/pandas.libs/msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+    "artifacts/standalone/JASC/_internal/PIL/_avif.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/PIL/_imaging.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/PIL/_imagingcms.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/PIL/_imagingmath.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/PIL/_imagingtk.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/PIL/_webp.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/PySide6/MSVCP140.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/MSVCP140_1.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/MSVCP140_2.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/opengl32sw.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/pyside6.abi3.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Core.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Gui.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Network.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6OpenGL.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Pdf.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Qml.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6QmlMeta.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6QmlModels.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6QmlWorkerScript.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Quick.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Svg.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6VirtualKeyboard.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/Qt6Widgets.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/QtCore.pyd",
+    "artifacts/standalone/JASC/_internal/PySide6/QtGui.pyd",
+    "artifacts/standalone/JASC/_internal/PySide6/QtNetwork.pyd",
+    "artifacts/standalone/JASC/_internal/PySide6/QtWidgets.pyd",
+    "artifacts/standalone/JASC/_internal/PySide6/VCRUNTIME140.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/VCRUNTIME140_1.dll",
+    "artifacts/standalone/JASC/_internal/scipy/_cyutility.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy.libs/libscipy_openblas-64eda39e79589aedb16f58e5547eb599.dll",
+    "artifacts/standalone/JASC/_internal/shiboken6/MSVCP140.dll",
+    "artifacts/standalone/JASC/_internal/shiboken6/Shiboken.pyd",
+    "artifacts/standalone/JASC/_internal/shiboken6/shiboken6.abi3.dll",
+    "artifacts/standalone/JASC/_internal/shiboken6/VCRUNTIME140.dll",
+    "artifacts/standalone/JASC/_internal/shiboken6/VCRUNTIME140_1.dll",
+    "artifacts/standalone/JASC/_internal/_polars_runtime_32/_polars_runtime.pyd",
+    "artifacts/standalone/JASC/_internal/statsmodels/nonparametric/_smoothers_lowess.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/integrate/_dop.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/integrate/_odepack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/integrate/_quadpack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/integrate/_vode.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/interpolate/_dfitpack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/interpolate/_dierckx.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/interpolate/_fitpack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/interpolate/_interpnd.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/interpolate/_ppoly.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/interpolate/_rbfinterp_pythran.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/interpolate/_rgi_cython.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/cython_blas.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/cython_lapack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_batched_linalg.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_cythonized_array_utils.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_decomp_interpolative.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_decomp_lu_cython.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_decomp_update.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_fblas.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_flapack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_linalg_pythran.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_matfuncs_expm.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_matfuncs_schur_sqrtm.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_matfuncs_sqrtm_triu.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/linalg/_solve_toeplitz.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/ndimage/_nd_image.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/ndimage/_ni_label.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/ndimage/_rank_filter_1d.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/odr/__odrpack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_bglu_dense.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_direct.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_group_columns.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_lbfgsb.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_lsap.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_minpack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_moduleTNC.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_pava_pybind.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_slsqplib.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_zeros.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/signal/_max_len_seq_inner.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/signal/_peak_finding_utils.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/signal/_sigtools.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/signal/_sosfilt.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/signal/_spline.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/signal/_upfirdn_apply.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/_csparsetools.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/_sparsetools.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/_ckdtree.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/_distance_pybind.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/_distance_wrap.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/_hausdorff.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/_qhull.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/_voronoi.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/cython_special.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/_comb.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/_ellip_harm_2.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/_gufuncs.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/_specfun.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/_special_ufuncs.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/_ufuncs.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/special/_ufuncs_cxx.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_ansari_swilk_statistics.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_biasedurn.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_qmc_cy.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_qmvnt_cy.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_sobol.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_stats.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_stats_pythran.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/_lib/messagestream.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/_lib/_ccallback_c.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/_lib/_fpumode.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/_lib/_uarray/_uarray.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_levy_stable/levyst.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/stats/_rcont/rcont.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/transform/_rigid_transform_cy.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/spatial/transform/_rotation_cy.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/csgraph/_flow.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/csgraph/_matching.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/csgraph/_min_spanning_tree.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/csgraph/_reordering.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/csgraph/_shortest_path.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/csgraph/_tools.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/csgraph/_traversal.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/linalg/_propack.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/linalg/_dsolve/_superlu.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/sparse/linalg/_eigen/arpack/_arpacklib.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_highspy/_core.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_highspy/_highs_options.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_lsq/givens_elimination.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/optimize/_trlib/_trlib.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/scipy/fft/_pocketfft/pypocketfft.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/generic/qtuiotouchplugin.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/iconengines/qsvgicon.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qgif.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qicns.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qico.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qjpeg.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qpdf.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qsvg.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qtga.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qtiff.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qwbmp.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/imageformats/qwebp.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/networkinformation/qnetworklistmanager.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/platforminputcontexts/qtvirtualkeyboardplugin.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/platforms/qdirect2d.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/platforms/qminimal.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/platforms/qoffscreen.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/platforms/qwindows.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/styles/qmodernwindowsstyle.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/tls/qcertonlybackend.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/tls/qopensslbackend.dll",
+    "artifacts/standalone/JASC/_internal/PySide6/plugins/tls/qschannelbackend.dll",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/algos.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/arrays.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/byteswap.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/groupby.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/hashing.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/hashtable.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/index.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/indexing.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/internals.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/interval.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/join.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/json.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/lib.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/missing.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/ops.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/ops_dispatch.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/pandas_datetime.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/pandas_parser.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/parsers.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/properties.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/reshape.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/sas.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/sparse.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/testing.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslib.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/writers.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/_cyutility.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/base.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/ccalendar.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/conversion.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/dtypes.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/fields.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/nattype.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/np_datetime.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/offsets.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/parsing.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/period.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/strptime.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/timedeltas.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/timestamps.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/timezones.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/tzconversion.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/tslibs/vectorized.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/window/aggregations.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/pandas/_libs/window/indexers.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/fft/_pocketfft_umath.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/linalg/_umath_linalg.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/bit_generator.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/mtrand.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/_bounded_integers.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/_common.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/_generator.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/_mt19937.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/_pcg64.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/_philox.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/random/_sfc64.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/_core/_multiarray_tests.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/numpy/_core/_multiarray_umath.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/matplotlib/backends/_backend_agg.cp313-win_amd64.pyd",
+    "artifacts/standalone/JASC/_internal/cryptography/hazmat/bindings/_rust.pyd"
+  ],
+  "release_archives": {
+    "windows": {
+      "path": "artifacts\\releases\\JASC-Windows-x86_64-0.1.0.zip",
+      "member_count": 1406,
+      "license_files": [
+        "JASC/_internal/cryptography-46.0.7.dist-info/licenses/LICENSE",
+        "JASC/_internal/cryptography-46.0.7.dist-info/licenses/LICENSE.APACHE",
+        "JASC/_internal/cryptography-46.0.7.dist-info/licenses/LICENSE.BSD",
+        "JASC/_internal/matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+        "JASC/_internal/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/LICENSE.txt",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/ma/LICENSE",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+        "JASC/_internal/numpy-2.4.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+        "JASC/_internal/scipy-1.17.1.dist-info/LICENSE.txt",
+        "JASC/LICENSE"
+      ],
+      "root_entries": [
+        "JASC/JASC-cli.exe",
+        "JASC/JASC.exe",
+        "JASC/README-WINDOWS.txt",
+        "JASC/LICENSE",
+        "JASC/JASC_Manual.pdf"
+      ],
+      "top_level_documentation_urls": {
+        "JASC/README-WINDOWS.txt": []
+      },
+      "python_sources": 21,
+      "jasc_license_matches_checkout": true
+    },
+    "linux": {
+      "path": "artifacts\\releases\\JASC-Linux-0.1.0.sh",
+      "member_count": 185,
+      "license_files": [
+        "LICENSE"
+      ],
+      "root_entries": [
+        "JASC_Manual.pdf",
+        "LICENSE",
+        "LINUX_INSTALL.txt",
+        "README.md",
+        "Test_Data/README.txt",
+        "Test_Data/SurfaceMap_Irregular.csv",
+        "Test_Data/SurfaceMap_README.txt",
+        "Test_Data/SurfaceMap_RegularGrid.csv",
+        "core/__init__.py",
+        "core/api_analysis.py",
+        "core/api_editing.py",
+        "core/api_large_data.py",
+        "core/api_recording.py",
+        "core/api_spectral.py",
+        "core/api_statistics_plots.py",
+        "core/api_summaries.py",
+        "core/api_summary_api.py",
+        "core/baseline_jobs.py",
+        "core/batch_processing.py",
+        "core/clipboard_io.py",
+        "core/color_scale.py",
+        "core/data_backends.py",
+        "core/data_prep.py",
+        "core/file_io.py",
+        "core/import_jobs.py"
+      ],
+      "top_level_documentation_urls": {
+        "LINUX_INSTALL.txt": [
+          "https://doc.qt.io/qt-6/linux-requirements.html"
+        ],
+        "README.md": [],
+        "Test_Data/README.txt": [],
+        "Test_Data/SurfaceMap_README.txt": [],
+        "requirements.txt": []
+      },
+      "python_sources": 103,
+      "jasc_license_matches_checkout": true
+    }
+  },
+  "asset_provenance": "User confirmed ownership of resources/logo.png and the two legacy Test_Data images.",
+  "local_git_head": "2a23fc0e082060b9265a49a722478657073973f9",
+  "qt_modules_bundled": [
+    "Qt6Core.dll",
+    "Qt6Gui.dll",
+    "Qt6Network.dll",
+    "Qt6OpenGL.dll",
+    "Qt6Pdf.dll",
+    "Qt6Qml.dll",
+    "Qt6QmlMeta.dll",
+    "Qt6QmlModels.dll",
+    "Qt6QmlWorkerScript.dll",
+    "Qt6Quick.dll",
+    "Qt6Svg.dll",
+    "Qt6VirtualKeyboard.dll",
+    "Qt6Widgets.dll"
+  ],
+  "direct_dependency_metadata_summary": {
+    "PySide6": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+    "pandas": "BSD 3-Clause License",
+    "polars": "Copyright (c) 2025 Ritchie Vink",
+    "openpyxl": "MIT",
+    "numpy": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "matplotlib": "License agreement for matplotlib versions 1.3.0 and later",
+    "scipy": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.",
+    "odrpack": "MIT License",
+    "SciencePlots": "MIT",
+    "statsmodels": "BSD License",
+    "cryptography": "Apache-2.0 OR BSD-3-Clause"
+  },
+  "scope_limits": [
+    "Installed metadata is supporting evidence; only three distribution metadata directories exist in the frozen bundle.",
+    "Full native-library, Rust crate and embedded Qt third-party provenance/source availability has not been cleared.",
+    "This is a technical licensing audit, not legal clearance.",
+    "Public release asset availability is now verified; complete corresponding-source coverage remains unverified."
+  ],
+  "findings": [
+    {
+      "priority": "high",
+      "finding": "Windows archive includes JASC GPL text but lacks a complete third-party licence/notice collection, including Python, Qt/PySide6, pandas, Matplotlib, Polars, odrpack, Pillow and statsmodels."
+    },
+    {
+      "priority": "high",
+      "finding": "Windows archive includes Qt6VirtualKeyboard.dll and qtvirtualkeyboardplugin.dll, a GPLv3 Qt module, plus other Qt modules, but no Qt-specific licence files or matched source manifest."
+    },
+    {
+      "priority": "high",
+      "finding": "No corresponding-source URL is present in the shipped Windows README. Release manifest lacks source commit, exact dependency lock and matched dependency-source references. Public release-page availability must also be checked."
+    },
+    {
+      "priority": "medium",
+      "finding": "JASC has the standard GPLv3 text but no explicit project copyright/licensing grant in README or main.py. Clarify GPL-3.0-only versus GPL-3.0-or-later."
+    },
+    {
+      "priority": "medium",
+      "finding": "Bundled NumPy 2.4.4 and installed/build-environment pandas 3.0.3 are outside current requirements bounds (<2 and <3). Do not treat requirements.txt as a release inventory."
+    },
+    {
+      "priority": "info",
+      "finding": "Linux installer embeds JASC source and GPL text and downloads rather than embeds third-party wheels; its packaging obligations differ from frozen Windows."
+    },
+    {
+      "priority": "info",
+      "finding": "User confirmed ownership of all three queried graphical assets."
+    }
+  ],
+  "primary_sources": [
+    "https://www.gnu.org/licenses/gpl-3.0.html",
+    "https://www.gnu.org/licenses/gpl-faq.en.html#AnonFTPAndSendSources",
+    "https://www.apache.org/licenses/GPL-compatibility",
+    "https://doc.qt.io/qtforpython-6/",
+    "https://doc.qt.io/qt-6.11/qtvirtualkeyboard-index.html",
+    "https://pyinstaller.org/en/stable/license.html",
+    "https://docs.python.org/3.13/license.html",
+    "https://pybaselines.readthedocs.io/en/stable/license.html"
+  ],
+  "assessment": "GPLv3 appears compatible with the reviewed direct dependency licences. The local Windows ZIP has concrete missing third-party notice/licence packaging; full binary/source compliance is not established.",
+  "recommended_actions": [
+    "Collect actual release-component licences/copyright/NOTICE files into a third-party notices directory; include native dependencies and required font notices.",
+    "Publish clear source directions next to the binary downloads, identifying matching JASC source/build scripts and applicable copyleft dependency sources.",
+    "Record exact frozen dependency/native-library versions and source provenance rather than treating requirements ranges as an inventory.",
+    "Add an explicit JASC copyright/licensing notice, choose GPL-3.0-only or GPL-3.0-or-later deliberately, and make legal information accessible in the application.",
+    "Extend release packaging/verification to check notices and source references; regenerate release packages only upon an explicit user request."
+  ],
+  "public_release_verification": {
+    "verified_date": "2026-11-12",
+    "url": "https://github.com/KZD72/JASC_dataProcessor/releases/tag/V0.1",
+    "tag": "V0.1",
+    "title": "Windows and Linux installers",
+    "asset_count": 6,
+    "asset_names_and_sizes_match_local": true,
+    "method": "Read-only public GitHub Releases API after approved network access",
+    "corresponding_source_coverage_verified": false
+  }
+}

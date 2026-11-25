@@ -1,0 +1,82 @@
+JASC WINDOWS X64 OFFLINE INSTALLER
+=================================
+
+INSTALL
+-------
+Run Setup.exe. Choose a new/empty folder; the default is:
+%LOCALAPPDATA%\Programs\JASC
+Installation is per Windows account, does not request administrator rights,
+and works offline. Python and all runtime libraries are bundled.
+
+Start JASC from Start > JASC Data Processor > JASC. The same Start menu folder
+contains the PDF manual, examples and uninstaller. JASC-cli.exe is available in
+the installation directory for command-line macro playback.
+
+Save personal projects outside the application directory. No PATH changes or
+file associations are made. Close JASC and its workers before uninstalling.
+
+UNINSTALL / REINSTALL
+--------------------
+Windows Settings > Apps > Installed apps > JASC Data Processor (x64) > Uninstall.
+Alternatively run Uninstall.exe in the installation folder or its Start shortcut.
+Only packaged files and JASC's per-user shortcuts/registration are removed.
+Unknown user-created files remain; a nonempty installation directory remains too.
+Uninstall an existing installer-managed copy before installing another version.
+
+For unattended deployment, NSIS /S is case sensitive:
+Setup.exe /S
+Setup.exe /S /D=C:\Users\yourname\Apps\JASC
+The optional /D path must be absolute, last, and unquoted even if it has spaces.
+Uninstall.exe /S
+
+To extract the runtime without shortcuts, uninstaller or Installed apps changes:
+Setup.exe /S /EXTRACTONLY /D=C:\path\to\a\new\empty\folder
+
+BUILD
+-----
+Use the Windows x64 Python environment in which the application already runs.
+PyInstaller >=6.16 and NSIS 3.x are build tools; recipients need neither tool.
+If PyInstaller is installed in that interpreter, an explicit tools path is not
+required. An existing local PyInstaller target folder can be passed as shown.
+
+powershell -NoProfile -ExecutionPolicy Bypass -File .\build_windows_installer.ps1 -PythonExe "C:\path\to\working\python.exe" -PyInstallerTools ".\artifacts\build_tools" -DownloadTools
+
+-DownloadTools fetches the pinned portable NSIS 3.12 compiler (SHA-256 checked)
+and upstream licence texts once, into ignored workspace folders. No global
+build-tool installation is made. The command's ExecutionPolicy override applies
+only to that PowerShell process; it does not change permanent system/user policy.
+On later runs omit -DownloadTools. -Makensis can select an existing compiler.
+-SkipBundle reuses the current bundle for installer iteration; use the default
+full build after any application/spec/environment changes.
+-TestInstall additionally installs the finished package into a fresh workspace
+test folder, temporarily registers its per-user shortcuts/Installed apps entry,
+tests installed executables, then uninstalls and checks user-file preservation.
+It refuses to run if a JASC registration or JASC Start menu folder already exists.
+
+OUTPUT AND VERIFICATION
+-----------------------
+output/installers/Setup.exe and Setup.exe.sha256
+output/installers/verification.json and build-environment.json
+output/installers/JASC-<version>-source.zip
+
+The default build tests GUI and console binaries from an unrelated directory
+with no external Python on PATH. Each runs eight real formula jobs in two spawned
+worker processes, verifies results/PIDs, and checks GUI construction, SVG/icon/PDF
+assets, example inputs, SciencePlots styles and the Excel engine.
+It then decodes the actual Setup.exe into a fresh workspace directory using
+/EXTRACTONLY, compares its manifest to the staged payload and checks every file's
+SHA-256. The same frozen-app diagnostics run from the extracted runtime, without
+creating per-user shortcuts or an Installed apps entry.
+The installer test compares every installed payload file against SHA-256 hashes.
+
+The source snapshot and retained dependency licences/source references are also
+installed. The inventory is not a certification of all native/transitive licensing.
+Requirements ranges are not a build lock: exact working-environment versions are
+recorded without upgrading/downgrading the environment automatically.
+
+This build is unsigned. Windows may display a SmartScreen warning.
+The requested generic Setup.exe filename causes NSIS diagnostic 9000 concerning
+Windows compatibility shims; that filename-only warning is explicitly acknowledged.
+All other NSIS warnings remain errors. A per-user execution-level manifest is used.
+An existing development-machine install/uninstall test is not a clean Windows VM
+test. See verification.json for what was actually tested for the delivered build.
